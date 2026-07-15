@@ -1,0 +1,94 @@
+body {
+    background-image: url(wp2020575.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.greet {
+    color: blueviolet;
+    background: linear-gradient(to top, darkblue, black);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.card {
+    color:rgb(89, 89, 200);
+    background: linear-gradient(to top, darkblue, purple);
+    border-radius: 20px;
+    padding: 0.5px;
+    border-style: dashed;
+    margin-top: 20px;
+}
+
+.My-birthday {
+    color: rgb(89, 89, 200);
+    background: linear-gradient(to top, darkblue, purple);
+    border-radius: 20px;
+    padding: 0.5px;
+    border-style: dashed;
+    margin-top: 20px;
+}
+
+.favorite {
+    color: rgb(89, 89, 200);
+    background: linear-gradient(to top, darkblue, purple);
+    border-radius: 20px;
+    padding: 0.5px;
+    border-style: dashed;
+    margin-top: 25px;
+}
+
+aside {
+    color: rgb(89, 89, 200);
+    background: linear-gradient(to top, darkblue, purple);
+    border-radius: 20px;
+    padding: 0.5px;
+    border-style: dashed;
+    margin-top: 25px;
+}
+
+.My-personality {
+    color: rgb(89, 89, 200);
+    background: linear-gradient(to top, darkblue, purple);
+    border-radius: 20px;
+    padding: 0.5px;
+    border-style: dashed;
+    margin-top: 25px;
+}
+
+
+.games {
+    color: rgb(89, 89, 200);
+    background: linear-gradient(to top, darkblue, purple);
+    border-radius: 20px;
+    padding: 0.5px;
+    border-style: dashed;
+    margin-top: 20px;
+}
+footer{
+    text-align: center;
+    color:aliceblue
+}
+footer button{
+    background: blue;
+    color: white;
+    margin-top: 25px;
+    cursor: pointer;
+    padding: 10px, 20px;
+}
+
+.Tiktok button {
+    background: black;
+    cursor: pointer;
+    padding: 10px, 20px;
+
+}
+
+.discord button {
+    background: rgb(91, 91, 214);
+    cursor: pointer;
+    padding: 10px, 20px;
+}
