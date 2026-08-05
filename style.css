@@ -1,5 +1,5 @@
 body {
-    background-image: url(wp2020575.jpg);
+    background-image: url(https://wallpaperaccess.com/full/1271047.jpg);
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: cover;
@@ -8,7 +8,7 @@ body {
 
 .greet {
     color: blueviolet;
-    background: linear-gradient(to top, darkblue, black);
+    background: linear-gradient(to top, rgb(192, 207, 135), rgb(104, 199, 136));
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     text-align: center;
     border-radius: 20px;
@@ -16,7 +16,7 @@ body {
 
 .card {
     color:rgb(89, 89, 200);
-    background: linear-gradient(to top, darkblue, purple);
+    background: linear-gradient(to top, rgb(192, 207, 135), rgb(104, 199, 136));
     border-radius: 20px;
     padding: 0.5px;
     border-style: dashed;
@@ -25,7 +25,7 @@ body {
 
 .My-birthday {
     color: rgb(89, 89, 200);
-    background: linear-gradient(to top, darkblue, purple);
+    background: linear-gradient(to top, rgb(192, 207, 135), rgb(104, 199, 136));
     border-radius: 20px;
     padding: 0.5px;
     border-style: dashed;
@@ -34,7 +34,7 @@ body {
 
 .favorite {
     color: rgb(89, 89, 200);
-    background: linear-gradient(to top, darkblue, purple);
+    background: linear-gradient(to top, rgb(192, 207, 135), rgb(104, 199, 136));
     border-radius: 20px;
     padding: 0.5px;
     border-style: dashed;
@@ -43,7 +43,7 @@ body {
 
 aside {
     color: rgb(89, 89, 200);
-    background: linear-gradient(to top, darkblue, purple);
+    background: linear-gradient(to top, rgb(192, 207, 135), rgb(104, 199, 136));
     border-radius: 20px;
     padding: 0.5px;
     border-style: dashed;
@@ -52,7 +52,7 @@ aside {
 
 .My-personality {
     color: rgb(89, 89, 200);
-    background: linear-gradient(to top, darkblue, purple);
+    background: linear-gradient(to top, rgb(192, 207, 135), rgb(104, 199, 136));
     border-radius: 20px;
     padding: 0.5px;
     border-style: dashed;
@@ -62,7 +62,7 @@ aside {
 
 .games {
     color: rgb(89, 89, 200);
-    background: linear-gradient(to top, darkblue, purple);
+    background: linear-gradient(to top, rgb(192, 207, 135), rgb(104, 199, 136));
     border-radius: 20px;
     padding: 0.5px;
     border-style: dashed;
